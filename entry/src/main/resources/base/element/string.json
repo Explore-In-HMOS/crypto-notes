@@ -11,6 +11,82 @@
     {
       "name": "EntryAbility_label",
       "value": "label"
+    },
+    {
+      "name": "app_title",
+      "value": "Crypto Notes"
+    },
+    {
+      "name": "session_active",
+      "value": "Session Active"
+    },
+    {
+      "name": "session_init_failed",
+      "value": "Init Failed"
+    },
+    {
+      "name": "new_note",
+      "value": "New Note"
+    },
+    {
+      "name": "journal",
+      "value": "Journal"
+    },
+    {
+      "name": "compose_placeholder",
+      "value": "Type your note..."
+    },
+    {
+      "name": "encrypt_and_save",
+      "value": "Encrypt & Save"
+    },
+    {
+      "name": "saved_title",
+      "value": "Saved"
+    },
+    {
+      "name": "note_empty_error",
+      "value": "Note cannot be empty"
+    },
+    {
+      "name": "encryption_failed_error",
+      "value": "Encryption failed"
+    },
+    {
+      "name": "decryption_failed_error",
+      "value": "Decryption failed"
+    },
+    {
+      "name": "hmac_ok",
+      "value": "HMAC OK"
+    },
+    {
+      "name": "hmac_intact",
+      "value": "HMAC intact"
+    },
+    {
+      "name": "hmac_mismatch",
+      "value": "HMAC mismatch"
+    },
+    {
+      "name": "no_notes",
+      "value": "No notes yet"
+    },
+    {
+      "name": "no_notes_hint",
+      "value": "Go back and tap +"
+    },
+    {
+      "name": "back_symbol",
+      "value": "<"
+    },
+    {
+      "name": "add_symbol",
+      "value": "+"
+    },
+    {
+      "name": "delete_symbol",
+      "value": "x"
     }
   ]
 }

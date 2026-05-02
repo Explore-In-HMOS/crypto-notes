@@ -1,9 +1,7 @@
-> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
-
 # Crypto Notes
-**Crypto Notes** is a lightweight HarmonyOS wearable app that demonstrates secure note storage with encryption and decryption using the HarmonyOS Crypto Framework. Users can type a note, encrypt it for storage, and decrypt it back for reading. The app also logs key interactions for clarity and debugging.
+**Crypto Notes** is a lightweight HarmonyOS wearable app that demonstrates secure note journaling with encryption, decryption, and integrity verification using the HarmonyOS Crypto Framework. Users can create notes, save them in encrypted form, and open the journal to decrypt and verify each entry.
 
-This project showcases secure state management, encryption handling, and user interaction on HarmonyOS wearable devices.
+This project showcases secure state management, per-note IV handling, HMAC integrity checks, and wearable-first navigation on HarmonyOS devices.
 
 # Preview
 <div>
@@ -14,10 +12,10 @@ This project showcases secure state management, encryption handling, and user in
 
 # Use Cases
 - **Secure Notes**: Users can write personal notes and save them in encrypted form.
-- **Encryption & Decryption**: Implements symmetric key encryption using HarmonyOS Crypto Framework.
-- **Logging**: Displays user actions (note typed, encrypted, decrypted, errors).
-- **Responsive UI**: Minimal, simple, and designed for small wearable screens.
-- **Educational Example**: Demonstrates practical usage of `@kit.CryptoArchitectureKit` and `buffer`.
+- **Encryption + Integrity**: Uses AES encryption and HMAC-SHA256 verification for note protection.
+- **Compose and Journal Flow**: Home page navigation to create notes and review encrypted history.
+- **On-Demand Decryption**: Tapping a journal item decrypts content and shows integrity status.
+- **Resource-Driven UI**: Colors and user-visible strings are moved into resource files for maintainability.
 
 # Technology
 ## Stack
@@ -26,6 +24,7 @@ This project showcases secure state management, encryption handling, and user in
 - **Tools**: DevEco Studio Version 5.1.0.828
 - **Libraries**:
     - `@kit.ArkUI`
+    - `@kit.ArkTS`
     - `@kit.CryptoArchitectureKit`
 
 ## Required Permissions
@@ -37,12 +36,25 @@ Crypto Notes
 |--- entry/src/main/ets/
 | |--- util/
 | | |--- CryptoService.ets
+| | |--- StorageService.ets
+| |
+| |--- model/
+| | |--- NoteEntry.ets
 | |
 | |--- pages/
 | | |--- Index.ets
+| | |--- ComposePage.ets
+| | |--- JournalPage.ets
 | |
-| |--- resources/
-| |--- screenshots/
+|--- entry/src/main/resources/
+| |--- base/element/
+| | |--- string.json
+| | |--- color.json
+| |
+| |--- dark/element/
+| | |--- color.json
+|
+|--- screenshots/
 ```
 
 # Constraints and Restrictions

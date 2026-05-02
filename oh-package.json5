@@ -1,6 +1,5 @@
 {
-  "modelVersion": "5.1.0",
-  "description": "Please describe the basic information.",
+  "modelVersion": "6.0.0",
   "dependencies": {
   },
   "devDependencies": {}

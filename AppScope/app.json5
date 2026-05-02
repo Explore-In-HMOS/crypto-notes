@@ -1,9 +1,9 @@
 {
   "app": {
-    "bundleName": "com.hmosdemos.wearable.cryptonotes",
+    "bundleName": "com.hmosdemos.wearable.crypto_notes",
     "vendor": "hmosdemos",
-    "versionCode": 1000000,
-    "versionName": "1.0.0",
+    "versionCode": 1000001,
+    "versionName": "1.1.0",
     "icon": "$media:app_layered_image",
     "label": "$string:app_name"
   }
