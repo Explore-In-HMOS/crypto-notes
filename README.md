@@ -1,3 +1,5 @@
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+
 # Crypto Notes
 **Crypto Notes** is a lightweight HarmonyOS wearable app that demonstrates secure note journaling with encryption, decryption, and integrity verification using the HarmonyOS Crypto Framework. Users can create notes, save them in encrypted form, and open the journal to decrypt and verify each entry.
 
